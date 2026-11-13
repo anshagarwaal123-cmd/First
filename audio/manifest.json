@@ -1,0 +1,73 @@
+{
+  "voice": "en-CA-LiamNeural",
+  "voice_description": "Microsoft English (Canada), male neural voice",
+  "rate": "-4%",
+  "generated_at_utc": "2026-10-30T07:45:54.423668+00:00",
+  "tracks": [
+    {
+      "file": "welcome.mp3",
+      "bytes": 69264,
+      "text": "Welcome, everyone, to the All-in-One Workspace. This application is developed by my trainer, Prince. Thank you for joining us. Let us begin."
+    },
+    {
+      "file": "tool-01.mp3",
+      "bytes": 11232,
+      "text": "Direct Chat"
+    },
+    {
+      "file": "tool-02.mp3",
+      "bytes": 12528,
+      "text": "PDF Editor"
+    },
+    {
+      "file": "tool-03.mp3",
+      "bytes": 11232,
+      "text": "Compressor"
+    },
+    {
+      "file": "tool-04.mp3",
+      "bytes": 13248,
+      "text": "AI Summarizer"
+    },
+    {
+      "file": "tool-05.mp3",
+      "bytes": 11376,
+      "text": "QR Code"
+    },
+    {
+      "file": "tool-06.mp3",
+      "bytes": 11664,
+      "text": "Smart Notes"
+    },
+    {
+      "file": "tool-07.mp3",
+      "bytes": 11232,
+      "text": "Converter"
+    },
+    {
+      "file": "tool-08.mp3",
+      "bytes": 11232,
+      "text": "Private Vault"
+    },
+    {
+      "file": "tool-09.mp3",
+      "bytes": 12816,
+      "text": "Advanced Calculator"
+    },
+    {
+      "file": "tool-10.mp3",
+      "bytes": 11232,
+      "text": "Doc Signer"
+    },
+    {
+      "file": "tool-11.mp3",
+      "bytes": 13536,
+      "text": "PDF Manager"
+    },
+    {
+      "file": "thank-you.mp3",
+      "bytes": 54576,
+      "text": "Thank you for your time and attention. This concludes our All-in-One Workspace presentation. I hope you found the walkthrough useful."
+    }
+  ]
+}
